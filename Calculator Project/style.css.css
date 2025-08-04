@@ -1,0 +1,108 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  color: white;
+  text-align: center;
+  background: linear-gradient(to bottom, #6a11cb, #2575fc),
+              linear-gradient(to top, #111, #333);
+  background-blend-mode: overlay;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.calculator-box {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 30px 20px;
+  max-width: 400px;
+  width: 100%;
+}
+
+h1 {
+  background-color: #1b1b4a;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+input[type="text"] {
+  width: 80%;
+  padding: 10px;
+  font-size: 18px;
+  margin: 10px auto;
+  display: block;
+  border-radius: 5px;
+  border: none;
+  text-align: center;
+}
+
+.operations button {
+  background-color: #00d1ff;
+  color: black;
+  border: none;
+  margin: 10px;
+  padding: 15px 25px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#result {
+  background-color: #11193f;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 24px;
+  margin-top: 20px;
+}
+
+.dialer-pad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  padding: 10px;
+  border-radius: 20px;
+  max-width: 240px;
+  margin: 30px auto 0;
+  background: transparent;
+}
+
+.dialer-btn {
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  font-size: 14px;
+  font-weight: bold;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: background 0.3s;
+  cursor: pointer;
+}
+
+.dialer-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.dialer-btn .letters {
+  font-size: 8px;
+  margin-top: 2px;
+  color: #ccc;
+}
+
+.dialer-btn.special {
+  background: #ff4ec4;
+  color: white;
+}
+
+.dialer-btn.icon {
+  font-size: 18px;
+}
